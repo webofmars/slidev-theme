@@ -1,6 +1,6 @@
 <script setup>
 defineProps({
-  // URL de l'image (optionnel — sinon utiliser <WomPlaceholder> dans le slot image)
+  // URL de l'image (optionnel - sinon utiliser <WomPlaceholder> dans le slot image)
   image: {
     type: String,
     default: '',

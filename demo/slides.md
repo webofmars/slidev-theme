@@ -1,6 +1,6 @@
 ---
 theme: slidev-theme-webofmars
-title: "Demo — slidev-theme-webofmars"
+title: "Demo - slidev-theme-webofmars"
 author: webofmars
 highlighter: shiki
 lineNumbers: false
@@ -36,7 +36,7 @@ Un paragraphe de texte normal. Le thème utilise la police **Inter** pour le cor
 - Troisième item avec du `code inline` dans la liste
   - Item imbriqué
 
-> Blockquote avec bordure orange accent `#FF5A02` — idéal pour les citations ou les points clés.
+> Blockquote avec bordure orange accent `#FF5A02` - idéal pour les citations ou les points clés.
 
 <!--
 Layout par défaut. Utilisé pour toutes les slides de contenu générales.
@@ -47,7 +47,7 @@ Barre dégradée cyan→orange en haut, logo couleur en haut à droite.
 layout: default
 ---
 
-# Typographie — Titres & Texte
+# Typographie - Titres & Texte
 
 <div class="grid grid-cols-2 gap-8">
 
@@ -55,9 +55,9 @@ layout: default
 
 ## Niveaux de titres
 
-# H1 — Titre principal
-## H2 — Titre secondaire
-### H3 — Titre tertiaire
+# H1 - Titre principal
+## H2 - Titre secondaire
+### H3 - Titre tertiaire
 
 Paragraphe de texte courant avec une longueur réaliste pour voir le rendu du line-height et de la lisibilité générale du thème.
 
@@ -93,7 +93,7 @@ classes utilitaires .pill et .pill-accent.
 layout: default
 ---
 
-# Typographie — Listes & Tableaux
+# Typographie - Listes & Tableaux
 
 <div class="grid grid-cols-2 gap-8">
 
@@ -141,7 +141,7 @@ Listes ordonnées, non ordonnées avec imbrication, et tableau avec alternance d
 layout: default
 ---
 
-# Typographie — Code
+# Typographie - Code
 
 Bloc de code avec coloration syntaxique (shiki) :
 
@@ -205,7 +205,7 @@ layout: two-cols
 
 # Layout : two-cols
 
-Colonne **gauche** — texte, listes, code.
+Colonne **gauche** - texte, listes, code.
 
 - Intégration continue (CI)
 - Déploiement continu (CD)
@@ -215,7 +215,7 @@ Colonne **gauche** — texte, listes, code.
 
 ::right::
 
-Colonne **droite** — même liberté de contenu.
+Colonne **droite** - même liberté de contenu.
 
 ```yaml
 pipeline:
@@ -294,7 +294,7 @@ image: /demo-bg.svg
 # Layout : image (plein écran)
 
 <!--
-Layout natif image — fond plein écran.
+Layout natif image - fond plein écran.
 Le titre s'affiche par-dessus si on le met dans le slot.
 -->
 
@@ -309,7 +309,7 @@ des organisations ont adopté le cloud
 ## Mais moins de 30 % ont une vraie culture DevOps
 
 <!--
-Layout natif fact — chiffre/stat mis en avant.
+Layout natif fact - chiffre/stat mis en avant.
 h1 = grande valeur, paragraphe = contexte.
 -->
 
@@ -320,10 +320,10 @@ layout: quote
 
 "La seule façon d'aller vite, c'est d'aller bien."
 
-— Robert C. Martin
+- Robert C. Martin
 
 <!--
-Layout natif quote — citation centrée.
+Layout natif quote - citation centrée.
 -->
 
 ---
@@ -335,7 +335,7 @@ layout: statement
 ## DevOps n'est pas un outil, c'est une culture.
 
 <!--
-Layout natif statement — affirmation courte et impactante.
+Layout natif statement - affirmation courte et impactante.
 -->
 
 ---
@@ -358,7 +358,7 @@ Contenu texte sur 58 % de la largeur, visuel à droite sur 42 %.
 
 <!--
 Layout deux colonnes. Le slot ::image:: place le contenu dans la colonne de droite.
-Le ratio est 58/42 — ajustable dans le CSS du layout.
+Le ratio est 58/42 - ajustable dans le CSS du layout.
 -->
 
 ---
@@ -467,10 +467,10 @@ Le thème expose des classes directement utilisables dans les slides.
 
 ## Couleurs de texte
 
-<p class="text-primary">`.text-primary` — #2C285B</p>
-<p class="text-secondary">`.text-secondary` — #09D4FD</p>
-<p class="text-accent">`.text-accent` — #FF5A02</p>
-<p class="text-muted">`.text-muted` — #506690</p>
+<p class="text-primary">`.text-primary` - #2C285B</p>
+<p class="text-secondary">`.text-secondary` - #09D4FD</p>
+<p class="text-accent">`.text-accent` - #FF5A02</p>
+<p class="text-muted">`.text-muted` - #506690</p>
 
 ## Badges / Pills
 
@@ -503,7 +503,7 @@ layout: default
 
 # Diagrammes Mermaid
 
-Le support Mermaid est intégré nativement dans Slidev — aucun plugin requis.
+Le support Mermaid est intégré nativement dans Slidev - aucun plugin requis.
 
 ```mermaid
 flowchart LR
@@ -541,5 +541,5 @@ Retrouvez tous les layouts et composants dans ce fichier `demo/slides.md`.
 **Composants :** `<WomLogo>` · `<WomPlaceholder>`
 
 <!--
-Slide de fin — réutilise le layout cover pour boucler.
+Slide de fin - réutilise le layout cover pour boucler.
 -->

@@ -17,13 +17,13 @@ Les slides de démo se trouvent dans `demo/`. Elles ont leur propre `package.jso
 qui référence le thème en local via `file:..`.
 
 ```bash
-# Option 1 — depuis la racine du thème (installe + lance en une commande)
+# Option 1 - depuis la racine du thème (installe + lance en une commande)
 cd _shared/slidev-theme-webofmars
 npm run demo
 ```
 
 ```bash
-# Option 2 — directement depuis le sous-dossier demo/
+# Option 2 - directement depuis le sous-dossier demo/
 cd _shared/slidev-theme-webofmars/demo
 npm install      # une seule fois
 npm run dev      # hot-reload sur http://localhost:3030

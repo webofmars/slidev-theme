@@ -50,7 +50,7 @@ defineProps({
   background: radial-gradient(circle, rgba(9, 212, 253, 0.07) 0%, rgba(9, 212, 253, 0) 70%);
 }
 
-/* Vertical 3-color accent bar — the chapter marker */
+/* Vertical 3-color accent bar - the chapter marker */
 .chapter-accent-bar {
   position: absolute;
   top: 0;

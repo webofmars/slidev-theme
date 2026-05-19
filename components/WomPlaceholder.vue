@@ -2,7 +2,7 @@
 import { computed } from 'vue'
 
 /**
- * WomPlaceholder — Réservation visuelle pour une illustration à venir
+ * WomPlaceholder - Réservation visuelle pour une illustration à venir
  *
  * Utilisation :
  *   <WomPlaceholder width="600" height="350" label="Schéma : pipeline CI/CD" />

@@ -37,7 +37,7 @@ defineProps({
   z-index: 0;
 }
 
-/* Gradient frame — conic-gradient flows around all 4 edges */
+/* Gradient frame - conic-gradient flows around all 4 edges */
 .cover-frame {
   position: absolute;
   inset: 0;

@@ -1,11 +1,11 @@
 /**
- * slidev-theme-webofmars — Global styles
+ * slidev-theme-webofmars - Global styles
  * Transposed from slidesk-theme/packages/theme/brand.css
  *
  * Color palette:
- *   Primary   #2C285B   (dark purple — backgrounds, headings)
- *   Secondary #09D4FD   (cyan — accents, links, highlights)
- *   Accent    #FF5A02   (orange — call-to-action, blockquotes)
+ *   Primary   #2C285B   (dark purple - backgrounds, headings)
+ *   Secondary #09D4FD   (cyan - accents, links, highlights)
+ *   Accent    #FF5A02   (orange - call-to-action, blockquotes)
  *   Success   #00D663
  *   Warning   #FFE671
  *   Danger    #FF696D
@@ -207,7 +207,7 @@ img {
 }
 
 /* ─── Slidev UI overrides ────────────────────────────────────────────────── */
-/* Hide the "Go to slide" autocomplete panel — navigate via keyboard / toolbar */
+/* Hide the "Go to slide" autocomplete panel - navigate via keyboard / toolbar */
 .autocomplete-list {
   display: none !important;
 }

@@ -26,7 +26,7 @@ defineProps({
   text-align: center;
 }
 
-/* Background — same gradient as cover */
+/* Background - same gradient as cover */
 .section-bg {
   position: absolute;
   inset: 0;
@@ -52,7 +52,7 @@ defineProps({
   max-width: 78%;
 }
 
-/* Section title — slightly smaller than chapter */
+/* Section title - slightly smaller than chapter */
 .section-content :deep(h1) {
   font-size: 3.8rem;
   color: #ffffff;
