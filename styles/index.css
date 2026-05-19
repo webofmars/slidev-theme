@@ -1,0 +1,207 @@
+/**
+ * slidev-theme-webofmars — Global styles
+ * Transposed from slidesk-theme/packages/theme/brand.css
+ *
+ * Color palette:
+ *   Primary   #2C285B   (dark purple — backgrounds, headings)
+ *   Secondary #09D4FD   (cyan — accents, links, highlights)
+ *   Accent    #FF5A02   (orange — call-to-action, blockquotes)
+ *   Success   #00D663
+ *   Warning   #FFE671
+ *   Danger    #FF696D
+ *   Info      #00B3FF
+ */
+
+/* ─── CSS Custom Properties ─────────────────────────────────────────────── */
+:root {
+  --wom-primary:          #2c285b;
+  --wom-primary-light:    #3d3875;
+  --wom-secondary:        #09d4fd;
+  --wom-accent:           #ff5a02;
+  --wom-success:          #00d663;
+  --wom-warning:          #ffe671;
+  --wom-danger:           #ff696d;
+  --wom-info:             #00b3ff;
+  --wom-neutral:          #506690;
+  --wom-bg-light:         #ffffff;
+  --wom-bg-dark:          #2c285b;
+  --wom-text-dark:        #2c285b;
+  --wom-text-light:       #ffffff;
+  --wom-text-muted:       #506690;
+
+  --wom-font-sans:        'Inter', 'Segoe UI', 'Roboto', 'Helvetica Neue', arial, sans-serif;
+  --wom-font-mono:        'Fira Code', 'Monaco', 'Consolas', 'Liberation Mono', monospace;
+
+  --wom-radius-sm:        4px;
+  --wom-radius-md:        8px;
+  --wom-radius-lg:        16px;
+
+  --wom-shadow-sm:        0 2px 4px rgb(0 0 0 / 10%);
+  --wom-shadow-md:        0 4px 12px rgb(0 0 0 / 15%);
+}
+
+/* ─── Slidev overrides ───────────────────────────────────────────────────── */
+.slidev-layout {
+  font-family: var(--wom-font-sans);
+  color: var(--wom-text-dark);
+  background: var(--wom-bg-light);
+}
+
+/* ─── Typography ─────────────────────────────────────────────────────────── */
+h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: var(--wom-secondary);
+  line-height: 1.15;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--wom-primary);
+  line-height: 1.2;
+  margin-bottom: 0.4rem;
+}
+
+h3 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--wom-primary-light);
+  margin-bottom: 0.3rem;
+}
+
+p {
+  line-height: 1.65;
+  margin-bottom: 0.6rem;
+}
+
+/* ─── Lists ──────────────────────────────────────────────────────────────── */
+ul {
+  list-style: disc;
+  padding-left: 1.4rem;
+  line-height: 1.75;
+}
+
+ol {
+  list-style: decimal;
+  padding-left: 1.4rem;
+  line-height: 1.75;
+}
+
+li {
+  margin-bottom: 0.25rem;
+}
+
+li::marker {
+  color: var(--wom-secondary);
+}
+
+/* ─── Links ──────────────────────────────────────────────────────────────── */
+a {
+  color: var(--wom-secondary);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+a:hover {
+  border-bottom-color: var(--wom-secondary);
+}
+
+/* ─── Code ───────────────────────────────────────────────────────────────── */
+code {
+  font-family: var(--wom-font-mono);
+  font-size: 0.85em;
+  background: #f0f0f8;
+  color: var(--wom-secondary);
+  padding: 0.15em 0.4em;
+  border-radius: var(--wom-radius-sm);
+}
+
+pre {
+  font-family: var(--wom-font-mono);
+  font-size: 0.78em;
+  background: var(--wom-primary);
+  color: var(--wom-text-light);
+  padding: 1rem 1.25rem;
+  border-radius: var(--wom-radius-md);
+  overflow-x: auto;
+  box-shadow: var(--wom-shadow-md);
+  text-align: left;
+}
+
+pre code {
+  background: none;
+  color: inherit;
+  padding: 0;
+}
+
+/* ─── Blockquotes ────────────────────────────────────────────────────────── */
+blockquote {
+  border-left: 4px solid var(--wom-accent);
+  background: #fff8f0;
+  color: var(--wom-primary);
+  padding: 0.6rem 1rem;
+  margin: 0.8rem 0;
+  border-radius: 0 var(--wom-radius-md) var(--wom-radius-md) 0;
+  font-style: italic;
+}
+
+/* ─── Tables ─────────────────────────────────────────────────────────────── */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.9em;
+}
+
+th {
+  background: var(--wom-primary);
+  color: var(--wom-text-light);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+td {
+  border: 1px solid #e0e0ec;
+  padding: 0.4rem 0.75rem;
+}
+
+tr:nth-child(even) td {
+  background: #f7f7fb;
+}
+
+/* ─── Images ─────────────────────────────────────────────────────────────── */
+img {
+  max-width: 100%;
+  max-height: 55vh;
+  border-radius: var(--wom-radius-md);
+  box-shadow: var(--wom-shadow-sm);
+}
+
+/* ─── Utility classes ────────────────────────────────────────────────────── */
+.text-primary   { color: var(--wom-primary); }
+.text-secondary { color: var(--wom-secondary); }
+.text-accent    { color: var(--wom-accent); }
+.text-muted     { color: var(--wom-text-muted); }
+.text-light     { color: var(--wom-text-light); }
+
+.bg-primary     { background-color: var(--wom-primary); color: var(--wom-text-light); }
+.bg-secondary   { background-color: var(--wom-secondary); color: var(--wom-primary); }
+.bg-accent      { background-color: var(--wom-accent); color: var(--wom-text-light); }
+
+.pill {
+  display: inline-block;
+  background: var(--wom-secondary);
+  color: var(--wom-primary);
+  font-weight: 700;
+  font-size: 0.75em;
+  padding: 0.2em 0.7em;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+}
+
+.pill-accent {
+  background: var(--wom-accent);
+  color: white;
+}

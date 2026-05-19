@@ -1,0 +1,32 @@
+{
+  "name": "slidev-theme-webofmars",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Official Slidev theme for webofmars presentations",
+  "keywords": [
+    "slidev-theme",
+    "webofmars"
+  ],
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "demo": "npm install --prefix demo && npm run dev --prefix demo",
+    "demo:export": "npm run export --prefix demo"
+  },
+  "devDependencies": {
+    "@slidev/types": "^0.50.0"
+  },
+  "slidev": {
+    "colorSchema": "light",
+    "defaults": {
+      "aspectRatio": "16/9",
+      "canvasWidth": 980,
+      "fonts": {
+        "sans": "Inter",
+        "mono": "Fira Code"
+      }
+    }
+  }
+}

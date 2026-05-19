@@ -1,0 +1,13 @@
+{
+  "name": "slidev-theme-webofmars-demo",
+  "private": true,
+  "scripts": {
+    "dev": "slidev slides.md",
+    "build": "slidev build slides.md --out ../dist/demo",
+    "export": "slidev export slides.md --output demo.pdf"
+  },
+  "dependencies": {
+    "@slidev/cli": "^0.50.0",
+    "slidev-theme-webofmars": "file:.."
+  }
+}
