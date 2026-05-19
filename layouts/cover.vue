@@ -10,22 +10,14 @@ defineProps({
     <!-- Gradient background -->
     <div class="cover-bg" />
 
-    <!-- Logo top-right -->
-    <div class="cover-logo">
-      <WomLogo variant="white" height="40" />
-    </div>
+    <!-- Gradient frame border running all the way around -->
+    <div class="cover-frame" />
 
     <!-- Main content slot -->
     <div class="cover-content">
       <slot />
     </div>
 
-    <!-- Bottom bar -->
-    <div class="cover-footer">
-      <span class="cover-footer-brand">webofmars.com</span>
-      <span class="cover-footer-separator">·</span>
-      <span>Formation DevOps</span>
-    </div>
   </div>
 </template>
 
@@ -45,23 +37,32 @@ defineProps({
   z-index: 0;
 }
 
-/* Decorative accent bar at top */
-.cover-bg::before {
-  content: '';
+/* Gradient frame — conic-gradient flows around all 4 edges */
+.cover-frame {
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 5px;
-  background: linear-gradient(90deg, #09d4fd, #ff5a02);
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  padding: 10px;
+  background: conic-gradient(
+    from 315deg,
+    #2c285b   0%,
+    #09d4fd  25%,
+    #ec10d7  50%,
+    #09d4fd  75%,
+    #2c285b 100%
+  );
+  /* Mask: show only the padding (border) area, hide the inner content area */
+  -webkit-mask:
+    linear-gradient(#000, #000) content-box,
+    linear-gradient(#000, #000);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000, #000) content-box,
+    linear-gradient(#000, #000);
+  mask-composite: exclude;
 }
 
-.cover-logo {
-  position: absolute;
-  top: 1.5rem;
-  right: 1.5rem;
-  z-index: 10;
-}
 
 .cover-content {
   position: relative;
@@ -69,9 +70,11 @@ defineProps({
   flex: 1;
   display: flex;
   flex-direction: column;
+  align-items: center;
   justify-content: center;
   padding: 3rem 4rem;
   color: #ffffff;
+  text-align: center;
 }
 
 /* Override typography for cover dark background */
@@ -94,25 +97,4 @@ defineProps({
   font-size: 1rem;
 }
 
-.cover-footer {
-  position: relative;
-  z-index: 5;
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 0.75rem 1.5rem;
-  background: rgba(0 0 0 / 20%);
-  color: rgba(255 255 255 / 60%);
-  font-size: 0.78rem;
-  letter-spacing: 0.03em;
-}
-
-.cover-footer-brand {
-  color: #09d4fd;
-  font-weight: 600;
-}
-
-.cover-footer-separator {
-  opacity: 0.4;
-}
 </style>

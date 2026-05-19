@@ -9,14 +9,6 @@ defineProps({
 
 <template>
   <div class="wom-default slidev-layout">
-    <!-- Top accent bar -->
-    <div class="layout-topbar" />
-
-    <!-- Logo -->
-    <div class="layout-logo">
-      <WomLogo variant="color" height="28" />
-    </div>
-
     <!-- Content area -->
     <div class="layout-content">
       <slot />
@@ -33,23 +25,10 @@ defineProps({
   overflow: hidden;
 }
 
-.layout-topbar {
-  height: 4px;
-  background: linear-gradient(90deg, #09d4fd, #ff5a02);
-  flex-shrink: 0;
-}
-
-.layout-logo {
-  position: absolute;
-  top: 0.75rem;
-  right: 1rem;
-  z-index: 10;
-}
-
 .layout-content {
   flex: 1;
-  padding: 2rem 2.5rem 1.5rem;
-  overflow: auto;
+  padding: 2rem 2.5rem 2.75rem;
+  overflow: hidden;
 }
 
 .layout-content :deep(h1),

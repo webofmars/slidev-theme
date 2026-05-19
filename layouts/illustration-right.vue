@@ -14,14 +14,6 @@ defineProps({
 
 <template>
   <div class="wom-illustration-right slidev-layout">
-    <!-- Header accent bar -->
-    <div class="layout-topbar" />
-
-    <!-- Logo -->
-    <div class="layout-logo">
-      <WomLogo variant="color" height="28" />
-    </div>
-
     <!-- Two-column body -->
     <div class="layout-body">
       <!-- Left: text content -->
@@ -48,30 +40,17 @@ defineProps({
   overflow: hidden;
 }
 
-.layout-topbar {
-  height: 4px;
-  background: linear-gradient(90deg, #09d4fd, #ff5a02);
-  flex-shrink: 0;
-}
-
-.layout-logo {
-  position: absolute;
-  top: 1rem;
-  right: 1rem;
-  z-index: 10;
-}
-
 .layout-body {
   flex: 1;
   display: grid;
   grid-template-columns: 58fr 42fr;
   gap: 2rem;
-  padding: 2rem 2.5rem 1.5rem;
+  padding: 2rem 2.5rem 2.75rem;
   align-items: center;
 }
 
 .layout-col-text {
-  overflow: auto;
+  overflow: hidden;
 }
 
 .layout-col-text :deep(h1),

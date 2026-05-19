@@ -7,15 +7,8 @@ defineProps({
 <template>
   <div class="wom-section slidev-layout">
     <div class="section-bg" />
-
-    <div class="section-logo">
-      <WomLogo variant="white" height="32" />
-    </div>
-
     <div class="section-content">
-      <div class="section-badge" v-if="$slots.default">
-        <slot />
-      </div>
+      <slot />
     </div>
   </div>
 </template>
@@ -29,72 +22,60 @@ defineProps({
   justify-content: center;
   height: 100%;
   overflow: hidden;
+  padding-bottom: 35px;
+  text-align: center;
 }
 
+/* Background — same gradient as cover */
 .section-bg {
   position: absolute;
   inset: 0;
-  background: var(--wom-primary, #2c285b);
+  background: linear-gradient(135deg, #2c285b 0%, #1a1740 60%, #0a0820 100%);
+  z-index: 0;
 }
 
-/* Decorative geometric accent */
-.section-bg::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 4px;
-  background: linear-gradient(90deg, #09d4fd, #ff5a02);
-}
-
+/* Pink glow bottom-left for visual variety vs chapter */
 .section-bg::after {
   content: '';
   position: absolute;
-  bottom: -80px;
-  right: -80px;
-  width: 320px;
-  height: 320px;
+  bottom: -60px;
+  left: -60px;
+  width: 420px;
+  height: 420px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(9, 212, 253, 0.12) 0%, rgba(9, 212, 253, 0) 70%);
-}
-
-.section-logo {
-  position: absolute;
-  top: 1.5rem;
-  right: 1.5rem;
-  z-index: 10;
+  background: radial-gradient(circle, rgba(236, 16, 215, 0.09) 0%, rgba(236, 16, 215, 0) 70%);
 }
 
 .section-content {
   position: relative;
   z-index: 5;
-  text-align: center;
-  padding: 2rem;
-  color: white;
-  max-width: 80%;
+  max-width: 78%;
 }
 
-/* h1 inside section slide */
-.section-content :deep(h1),
-.section-content :deep(p) {
-  color: #09d4fd;
-  font-size: 2.8rem;
+/* Section title — slightly smaller than chapter */
+.section-content :deep(h1) {
+  font-size: 3.8rem;
+  color: #ffffff;
   font-weight: 700;
-  text-shadow: 0 2px 12px rgb(0 0 0 / 25%);
+  line-height: 1.1;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 16px rgb(0 0 0 / 30%);
 }
 
-/* secondary text */
-.section-content :deep(p) {
-  font-size: 1.2rem;
-  color: rgba(255 255 255 / 70%);
+/* Subtitle h2 in cyan */
+.section-content :deep(h2) {
+  font-size: 1.4rem;
+  color: #09d4fd;
   font-weight: 400;
+  margin-top: 0;
+  margin-bottom: 0;
 }
 
-.section-badge {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.8rem;
+/* Paragraph in muted white */
+.section-content :deep(p) {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.65);
+  font-weight: 400;
+  margin-top: 0.5rem;
 }
 </style>

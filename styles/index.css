@@ -205,3 +205,9 @@ img {
   background: var(--wom-accent);
   color: white;
 }
+
+/* ─── Slidev UI overrides ────────────────────────────────────────────────── */
+/* Hide the "Go to slide" autocomplete panel — navigate via keyboard / toolbar */
+.autocomplete-list {
+  display: none !important;
+}

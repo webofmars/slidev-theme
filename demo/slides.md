@@ -10,8 +10,6 @@ lineNumbers: false
 
 ## Sous-titre ou accroche de la session
 
-<WomLogo variant="white" height="36" style="margin-top: 1rem" />
-
 <!--
 Slide de type "cover".
 Layout : cover (défaut pour la première slide).
@@ -189,7 +187,7 @@ Idéal pour marquer le début d'un nouveau module ou chapitre.
 -->
 
 ---
-layout: section
+layout: chapter
 ---
 
 # Chapitre 2
@@ -197,7 +195,147 @@ layout: section
 ## Un autre séparateur avec sous-titre
 
 <!--
-Variante section avec h1 + p (ou h2) — le h2 s'affiche en blanc atténué.
+Layout chapter : centré, barre horizontale en haut.
+Niveau hiérarchique : sous-partie d'un chapitre.
+-->
+
+---
+layout: two-cols
+---
+
+# Layout : two-cols
+
+Colonne **gauche** — texte, listes, code.
+
+- Intégration continue (CI)
+- Déploiement continu (CD)
+- Infrastructure as Code
+
+> Chaque colonne est indépendante.
+
+::right::
+
+Colonne **droite** — même liberté de contenu.
+
+```yaml
+pipeline:
+  stages:
+    - build
+    - test
+    - deploy
+```
+
+- ArgoCD
+- Flux
+- Helm
+
+<!--
+Layout natif Slidev. Séparer gauche/droite avec ::right::
+-->
+
+---
+layout: two-cols-header
+---
+
+# Layout : two-cols-header
+
+Le header occupe toute la largeur. Les colonnes sont en dessous.
+
+::left::
+
+### Colonne gauche
+
+- Prometheus
+- Grafana
+- Loki
+
+::right::
+
+### Colonne droite
+
+- OpenTelemetry
+- Jaeger
+- Tempo
+
+<!--
+Layout natif Slidev. Header pleine largeur, puis ::left:: et ::right::
+-->
+
+---
+layout: image-right
+image: /demo-bg.svg
+---
+
+# Layout : image-right
+
+Layout natif Slidev avec image en colonne droite.
+
+- Ratio texte/image configurable via `imageSize`
+- Accepte une URL locale ou distante
+- Alternative à notre `illustration-right` customisé
+
+```md
+---
+layout: image-right
+image: /path/to/image.png
+---
+```
+
+<!--
+Layout natif image-right. Notre illustration-right est une version
+personnalisée avec plus de contrôle sur les proportions.
+-->
+
+---
+layout: image
+image: /demo-bg.svg
+---
+
+# Layout : image (plein écran)
+
+<!--
+Layout natif image — fond plein écran.
+Le titre s'affiche par-dessus si on le met dans le slot.
+-->
+
+---
+layout: fact
+---
+
+# Layout : Fact: 87 %
+
+des organisations ont adopté le cloud
+
+## Mais moins de 30 % ont une vraie culture DevOps
+
+<!--
+Layout natif fact — chiffre/stat mis en avant.
+h1 = grande valeur, paragraphe = contexte.
+-->
+
+---
+layout: quote
+---
+# Layout: quote
+
+"La seule façon d'aller vite, c'est d'aller bien."
+
+— Robert C. Martin
+
+<!--
+Layout natif quote — citation centrée.
+-->
+
+---
+layout: statement
+---
+
+# Layout: statement
+
+## DevOps n'est pas un outil, c'est une culture.
+
+<!--
+Layout natif statement — affirmation courte et impactante.
 -->
 
 ---
@@ -360,6 +498,33 @@ et badges/pills. Ces classes s'utilisent directement dans le Markdown des slides
 -->
 
 ---
+layout: default
+---
+
+# Diagrammes Mermaid
+
+Le support Mermaid est intégré nativement dans Slidev — aucun plugin requis.
+
+```mermaid
+flowchart LR
+  Dev -->|commit| Git
+  Git -->|CI trigger| Pipeline
+  Pipeline -->|build| Image
+  Pipeline -->|test| Tests
+  Image -->|push| Registry
+  Tests -->|✅| Deploy
+  Registry --> Deploy
+  Deploy -->|run| K8s
+  K8s -->|metrics| Monitoring
+  Monitoring -->|alert| Dev
+```
+
+<!--
+Diagramme Mermaid : cycle DevOps simplifié.
+Utiliser des blocs ```mermaid directement dans le Markdown.
+-->
+
+---
 layout: cover
 ---
 
@@ -371,7 +536,7 @@ Retrouvez tous les layouts et composants dans ce fichier `demo/slides.md`.
 
 ---
 
-**Layouts :** `cover` · `section` · `default` · `illustration-right`
+**Layouts :** `cover` · `chapter` · `section` · `default` · `illustration-right`
 
 **Composants :** `<WomLogo>` · `<WomPlaceholder>`
 
